@@ -1,0 +1,41 @@
+{
+  "heading": "G6_Prepositions(writing)",
+  "topics": [
+    {
+      "heading": "Prepositions(Writing)",
+      "questions": [
+        {
+          "questionNo": 1,
+          "type": "short",
+          "question": "Create a sentence using the word “pail.”",
+          "text_area": "",
+          "answer": ["We carried a pail of water from the well to water the garden."]
+        },
+        {
+          "questionNo": 2,
+          "type": "short",
+          "question": "Create a sentence using the word park, meaning “to stop and leave a vehicle in a place.”",
+          "text_area": "",
+          "answer": ["Please park your bicycle near the school gate."]
+        },
+        {
+          "questionNo": 3,
+          "type": "short",
+          "question": "Create a sentence using the word light, meaning “to stop and leave a vehicle in a place.”",
+          "text_area": "",
+          "answer": ["The bag is very light, so that I can carry it easily."]
+        },
+        {
+          "questionNo": 4,
+          "type": "long",
+          "question": "Some students feel that school uniforms limit their freedom of expression and make school uncomfortable. Others believe that uniforms create discipline, reduce distractions, and promote equality among students. <br>Write a paragraph (100–130 words) explaining your opinion on whether school uniforms should be compulsory or not. Clearly choose one side and give strong reasons to support your viewpoint. <br>Use real-life examples or school-related situations to make your opinion clear and convincing.",
+
+          "text_area": "",
+          "answer": [""]
+        }
+
+
+      ]
+    }
+  ]
+}
